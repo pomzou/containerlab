@@ -1,0 +1,14 @@
+name: vlan-basic
+
+topology:
+  nodes:
+    switch1:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:latest
+      
+    switch2:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:latest
+
+  links:
+    - endpoints: ["switch1:e1-1", "switch2:e1-1"]

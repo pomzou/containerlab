@@ -1,0 +1,21 @@
+---
+pc1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.4
+pc2:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.5
+switch1:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 172.20.20.3
+switch2:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 172.20.20.2

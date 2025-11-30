@@ -1,0 +1,195 @@
+{
+  "name": "trunk-access",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-185b26a2fa7e",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "pc1": {
+      "index": "0",
+      "shortname": "pc1",
+      "longname": "clab-trunk-access-pc1",
+      "fqdn": "pc1.trunk-access.io",
+      "group": "",
+      "labdir": "/home/gannm/containerlab/clab-trunk-access/pc1",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-185b26a2fa7e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/gannm/containerlab/clab-trunk-access/pc1",
+        "clab-node-longname": "clab-trunk-access-pc1",
+        "clab-node-name": "pc1",
+        "clab-node-type": "",
+        "clab-owner": "gannm",
+        "clab-topo-file": "/home/gannm/containerlab/trunk-access.yaml",
+        "containerlab": "trunk-access"
+      },
+      "port-bindings": [
+      ]
+    },
+    "pc2": {
+      "index": "1",
+      "shortname": "pc2",
+      "longname": "clab-trunk-access-pc2",
+      "fqdn": "pc2.trunk-access.io",
+      "group": "",
+      "labdir": "/home/gannm/containerlab/clab-trunk-access/pc2",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-185b26a2fa7e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/gannm/containerlab/clab-trunk-access/pc2",
+        "clab-node-longname": "clab-trunk-access-pc2",
+        "clab-node-name": "pc2",
+        "clab-node-type": "",
+        "clab-owner": "gannm",
+        "clab-topo-file": "/home/gannm/containerlab/trunk-access.yaml",
+        "containerlab": "trunk-access"
+      },
+      "port-bindings": [
+      ]
+    },
+    "switch1": {
+      "index": "2",
+      "shortname": "switch1",
+      "longname": "clab-trunk-access-switch1",
+      "fqdn": "switch1.trunk-access.io",
+      "group": "",
+      "labdir": "/home/gannm/containerlab/clab-trunk-access/switch1",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "1a:e2:02:00:00:00",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-185b26a2fa7e",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/home/gannm/containerlab/clab-trunk-access/switch1",
+        "clab-node-longname": "clab-trunk-access-switch1",
+        "clab-node-name": "switch1",
+        "clab-node-type": "ixr-d2l",
+        "clab-owner": "gannm",
+        "clab-topo-file": "/home/gannm/containerlab/trunk-access.yaml",
+        "containerlab": "trunk-access"
+      },
+      "port-bindings": [
+      ]
+    },
+    "switch2": {
+      "index": "3",
+      "shortname": "switch2",
+      "longname": "clab-trunk-access-switch2",
+      "fqdn": "switch2.trunk-access.io",
+      "group": "",
+      "labdir": "/home/gannm/containerlab/clab-trunk-access/switch2",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "1a:42:03:00:00:00",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-185b26a2fa7e",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/home/gannm/containerlab/clab-trunk-access/switch2",
+        "clab-node-longname": "clab-trunk-access-switch2",
+        "clab-node-name": "switch2",
+        "clab-node-type": "ixr-d2l",
+        "clab-owner": "gannm",
+        "clab-topo-file": "/home/gannm/containerlab/trunk-access.yaml",
+        "containerlab": "trunk-access"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "switch1",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:9a:b3:27",
+          "peer": "z"
+        },
+        "z": {
+          "node": "switch2",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:33:a6:c1",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "switch1",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:90:5e:39",
+          "peer": "z"
+        },
+        "z": {
+          "node": "pc1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:0d:8c:8b",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "switch2",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:89:f2:b9",
+          "peer": "z"
+        },
+        "z": {
+          "node": "pc2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:9c:0f:75",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

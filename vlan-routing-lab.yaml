@@ -1,0 +1,30 @@
+name: vlan-routing-lab
+
+topology:
+  nodes:
+    # Cisco CSR1000v Router
+    router1:
+      kind: cisco_csr1000v
+      image: vrnetlab/cisco_csr1000v:16.09.07
+      
+    # Nokia SR Linux Switch 1
+    switch1:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:latest
+      
+    # Nokia SR Linux Switch 2
+    switch2:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:latest
+
+  links:
+    # Router to Switch1 (Trunk link for VLAN 10, 20)
+    # CSR1000v: Gi1は管理用、Gi2が最初のデータポート
+    - endpoints: ["router1:Gi2", "switch1:e1-1"]
+    
+    # Switch1 to Switch2 (Trunk link)
+    - endpoints: ["switch1:e1-2", "switch2:e1-1"]
+    
+    # Additional links for future expansion
+    - endpoints: ["switch1:e1-3", "switch2:e1-2"]
+    - endpoints: ["switch1:e1-4", "switch2:e1-3"]
